@@ -1,0 +1,74 @@
+{
+  "tests": [
+    {
+      "name": "Compilación del proyecto",
+      "setup": "",
+      "run": "mvn clean compile",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 5
+    },
+    {
+      "name": "Tests: Tarifa por Estrato",
+      "setup": "",
+      "run": "mvn test -Dtest=FacturadorEnergiaTest#testObtenerTarifaPorEstrato*",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 15
+    },
+    {
+      "name": "Tests: Límite de Consumo",
+      "setup": "",
+      "run": "mvn test -Dtest=FacturadorEnergiaTest#testCalcularLimiteConsumo*",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 15
+    },
+    {
+      "name": "Tests: Consumo Excedente",
+      "setup": "",
+      "run": "mvn test -Dtest=FacturadorEnergiaTest#testCalcularConsumoExcedente*",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 20
+    },
+    {
+      "name": "Tests: Costo de Consumo",
+      "setup": "",
+      "run": "mvn test -Dtest=FacturadorEnergiaTest#testCalcularCostoConsumo*",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 25
+    },
+    {
+      "name": "Tests: Factura Total",
+      "setup": "",
+      "run": "mvn test -Dtest=FacturadorEnergiaTest#testCalcularFacturaTotal*",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 15
+    },
+    {
+      "name": "Todos los tests",
+      "setup": "",
+      "run": "mvn clean test",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 15,
+      "points": 5
+    }
+  ]
+}
